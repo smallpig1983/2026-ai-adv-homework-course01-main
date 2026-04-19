@@ -1,0 +1,9 @@
+# 讓 Codex 可以在專案內修改檔案並跑指令
+sandbox_mode = "workspace-write"
+
+# 需要你同意才做「升權行為」：例如連網 / 跳出工作目錄
+approval_policy = "on-request"
+
+[sandbox_workspace_write]
+network_access = true
+writable_roots = ["~/.npm"]
